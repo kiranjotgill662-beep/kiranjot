@@ -1,2 +1,3 @@
 # kiranjot
-braching and merging
+branching and merging
+this is my feature branch 
